@@ -1,0 +1,3 @@
+# Veridra – authorised ad sellers.
+# Add the AdMob line here once the AdMob account exists, for example:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
