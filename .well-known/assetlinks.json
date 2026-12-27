@@ -1,0 +1,13 @@
+[
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.veridra.mobile",
+        "sha256_cert_fingerprints": [
+
+  "81:8B:51:DD:21:8E:91:22:11:85:BC:A6:3F:2D:C7:9E:48:E5:CD:C9:1D:9B:07:44:C8:A1:E1:FB:40:B9:93:83"
+        ]
+      }
+    }
+  ]
